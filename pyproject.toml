@@ -1,0 +1,17 @@
+[project]
+name = "cpi"
+version = "0.1.0"
+description = "Calculate Australian total CPI for specified period"
+readme = "README.md"
+authors = [
+    { name = "David Wales", email = "david.wales@swsphn.com.au" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+cpi = "cpi.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
