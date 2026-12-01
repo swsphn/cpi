@@ -35,8 +35,8 @@ def main():
         cpi_value = float(row["OBS_VALUE"])
         cpi_factor *= 1 + cpi_value / 100
 
-    actual_start_month = cpi_data[0]['TIME_PERIOD']
-    actual_end_month = cpi_data[-1]['TIME_PERIOD']
+    actual_start_month = cpi_data[0]["TIME_PERIOD"]
+    actual_end_month = cpi_data[-1]["TIME_PERIOD"]
 
     cpi_ratio = cpi_factor - 1
 
@@ -55,5 +55,6 @@ def main():
 
     print(f"{cpi_ratio:.3%}")
 
-if __name__ == '__main__':
+
+if __name__ == "__main__":
     main()

@@ -48,5 +48,5 @@ def get_cpi_data(start_month: date, end_month: date) -> None:
     url = f"https://data.api.abs.gov.au/rest/data/ABS,CPI,2.0.0/2.10001..50.M?{params}"
 
     with urllib.request.urlopen(url) as f:
-        csv_file = csv.DictReader(StringIO(f.read().decode('utf-8')))
+        csv_file = csv.DictReader(StringIO(f.read().decode("utf-8")))
         return csv_file
