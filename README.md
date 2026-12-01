@@ -17,13 +17,14 @@ Run `cpi --help` for help:
 cpi --help
 # usage: cpi [-h] start_month [end_month]
 # 
-# Get CPI percentage change between two dates
+# Get CPI percentage change between two dates (inclusive)
 # 
 # positional arguments:
-#   start_month  CPI start month
-#   end_month    CPI end month (default: current month)
+#   start_month  CPI start month in ISO format (YYYY-MM)
+#   end_month    CPI end month in ISO format (YYYY-MM) (default: current month)
 # 
-# options: -h, --help   show this help message and exit
+# options:
+#   -h, --help   show this help message and exit
 ```
 
 For example to calculate the CPI percentage change from October 2025 to
