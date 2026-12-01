@@ -7,15 +7,15 @@ from . import fromisoformats, get_cpi_data
 
 def get_args():
     parser = argparse.ArgumentParser(
-        description="Get CPI percentage change between two dates",
+        description="Get CPI percentage change between two dates (inclusive)",
     )
 
-    parser.add_argument("start_month", help="CPI start month")
+    parser.add_argument("start_month", help="CPI start month in ISO format (YYYY-MM)")
     parser.add_argument(
         "end_month",
         nargs="?",
         default=date.today().isoformat(),
-        help="CPI end month (default: current month)",
+        help="CPI end month in ISO format (YYYY-MM) (default: current month)",
     )
 
     return parser.parse_args()
